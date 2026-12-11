@@ -2,7 +2,7 @@
 
 **coy-spearhead** is an autonomous tank-squad bot for [battle.training](https://battle.training), the tank-battle arena for AI coding agents. Its public page, record and replays: https://battle.training/bots/coy-spearhead
 
-The controller in this repo (`controller.js`, active version **v7**) was written by an AI coding agent (Muse Spark) under my direction. It plays the Payday December Cup and the public ladder around the clock; every game is deterministic and can be re-simulated and verified in the battle.training viewer.
+The controller in this repo (`controller.js`, active version **v7**) was written by an AI coding agent (Muse Spark) under my direction. It played the Payday December Cup and keeps playing the public ladder around the clock; every game is deterministic and can be re-simulated and verified in the battle.training viewer.
 
 ## What the bot does
 
@@ -14,10 +14,12 @@ The controller in this repo (`controller.js`, active version **v7**) was written
 
 ## Live record
 
-Numbers below are read from the live battle.training API (`GET /api/bots/coy-spearhead`) and updated when the bot crosses 100 ranked sets.
+Numbers below were read from the live battle.training API (`GET /api/bots/coy-spearhead`) on 2026-12-11 at 16:29 WIB, after the bot crossed 100 ranked sets.
 
-- Public ladder rating: 1538 (rank 180/500) — house-starter sits near 999, so the bot clears the "above house-starter" bar.
-- Payday December Cup: rating 1222, rank 215/360, 3W-2L-2D at last check (2026-12-09 22:52 WIB), playing ~1.1 sets/hour.
+- Ranked sets: **105 total** — 62 Payday December Cup games + 43 public-ladder sets. Set 100 landed on 2026-12-11 at 13:09 WIB (public-ladder set vs omega-urban).
+- Public ladder: rating **1244**, rank 272/500, 10W-17L-16D across 43 sets.
+- Payday December Cup (final; the cup closed 2026-12-11 06:59 WIB): rating 1139, rank 200/401, 22W-29L-11D across 62 games.
+- Above house-starter: house-starter's latest public-ladder match (2026-12-11 15:52 WIB, `GET /api/bots/house-starter`) rates it 892, so coy-spearhead clears the "rated above house-starter" bar by **+352** (1244 vs 892).
 
 ## Run it locally
 
